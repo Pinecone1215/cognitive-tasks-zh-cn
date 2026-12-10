@@ -262,6 +262,7 @@ main {
     display: flex;
     align-items: center;
     justify-content: center;
+    padding-bottom: 0.085rem;
 }
 #labt-instr div-instr:nth-of-type(1) div-eg div span:nth-of-type(2) {
     width: 2rem;
@@ -269,6 +270,7 @@ main {
     display: flex;
     align-items: center;
     justify-content: center;
+    padding-bottom: 0.085rem;
 }
 #labt-instr div-instr:nth-of-type(2) div-eg {
     position: relative;
@@ -302,6 +304,7 @@ main {
     display: flex;
     align-items: center;
     justify-content: center;
+    padding-bottom: 0.085rem;
 }
 #labt-instr div-instr:nth-of-type(2) div-eg div span:nth-of-type(2) {
     width: 2rem;
@@ -350,6 +353,7 @@ main {
     display: flex;
     align-items: center;
     justify-content: center;
+    padding-bottom: 0.085rem;
 }
 #labt-instr div-instr:nth-of-type(4) div {
     position: relative;
