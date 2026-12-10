@@ -1,0 +1,1674 @@
+@charset "UTF-8";
+[hidden] { display: none !important; }
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html { font-size: 24px; }
+body {
+    font-family: sans-serif;
+    font-weight: 700;
+    user-select: none;
+    cursor: default;
+}
+main { 
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+    transition: background-color 0.8s;
+}
+#env {
+    width: 40rem;
+    height: 24rem;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    transform: translateY(-0.4rem);
+}
+#env h1, #env h2 {
+    width: 100%;
+    text-align: center;
+}
+#env h2 {
+    margin-top: 0.3rem;
+}
+#env div-line {
+    width: 100%;
+    height: 0;
+    flex-shrink: 0;
+    border-top: 1px solid black;
+    display: block;
+    margin: 1.2rem 0;
+}
+#env div-input {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin-left: 1rem;
+    gap: 1.6rem;
+}
+#env div-input input[type="checkbox"] {
+    appearance: none;
+    width: 1rem;
+    height: 1rem;
+    border: 0.16rem solid black;
+    border-radius: 50%;
+    padding: 0.12rem;
+    background-clip: content-box;
+    transform: translateY(0.05rem);
+    transition: background-color 0.3s;
+    cursor: pointer;
+}
+#env div-input input[type="checkbox"]:checked {
+    background-color: black;
+}
+#env div-input label {
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+}
+#env-btn {
+    width: 6.4rem;
+    height: 2.4rem;
+    border: 0;
+    border-radius: 1.2rem;
+    background-color: black;
+    margin-top: 2.4rem;
+    padding-bottom: 0.12rem;
+    font-size: inherit;
+    font-family: inherit;
+    font-weight: inherit;
+    color: white;
+    transition: background-color 0.3s;
+}
+#env-btn:hover {
+    background-color: gray;
+    cursor: pointer;
+}
+#env-btn:disabled {
+    background-color: gray;
+    cursor: not-allowed;
+}
+#stai {
+    width: 40rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 4rem;
+}
+#stai h1 { margin-bottom: 1rem; }
+#stai h1 {
+    width: 100%;
+    text-align: center;
+}
+#stai p {
+    width: 100%;
+}
+#stai > div {
+    width: 100%;
+}
+#stai div-line {
+    width: 100%;
+    height: 0;
+    flex-shrink: 0;
+    border-top: 1px solid black;
+    display: block;
+    margin: 1.2rem 0;
+}
+#stai div-input {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin-left: 1rem;
+    gap: 0.36rem;
+}
+#stai div-input input[type="radio"] {
+    appearance: none;
+    width: 1rem;
+    height: 1rem;
+    border: 0.16rem solid black;
+    border-radius: 50%;
+    padding: 0.12rem;
+    background-clip: content-box;
+    transform: translateY(0.05rem);
+    transition: background-color 0.3s;
+    cursor: pointer;
+}
+#stai div-input input[type="radio"]:checked {
+    background-color: black;
+}
+#stai div-input label {
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+}
+#stai > div div-line {
+    width: 100%;
+    height: 0;
+    flex-shrink: 0;
+    border-top: 1px solid gainsboro;
+    display: block;
+    margin: 1.2rem 0;
+}
+#stai-btn {
+    width: 6.4rem;
+    height: 2.4rem;
+    border: 0;
+    border-radius: 1.2rem;
+    background-color: black;
+    margin-top: 2.4rem;
+    margin-bottom: 16rem;
+    padding-bottom: 0.12rem;
+    font-size: inherit;
+    font-family: inherit;
+    font-weight: inherit;
+    color: white;
+    transition: background-color 0.3s;
+}
+#stai-btn:hover {
+    background-color: gray;
+    cursor: pointer;
+}
+#stai-btn:disabled {
+    background-color: gray;
+    cursor: not-allowed;
+}
+#labt-instr div-cover {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+#labt-instr div-cover button {
+    width: 6.4rem;
+    height: 2.4rem;
+    border: 0;
+    border-radius: 1.2rem;
+    background-color: black;
+    margin-top: 1.2rem;
+    padding-bottom: 0.12rem;
+    font-size: inherit;
+    font-family: inherit;
+    font-weight: inherit;
+    color: white;
+    transition: background-color 0.3s;
+}
+#labt-instr div-cover button:hover {
+    background-color: gray;
+    cursor: pointer;
+}
+#labt-instr div-instr {
+    width: 40rem;
+    height: 20rem;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 0.3rem;
+    gap: 1rem;
+    transform: translateY(-0.3rem);
+}
+#labt-instr div-instr p,
+#labt-instr div-instr ul {
+    width: 100%;
+}
+#labt-instr div-instr p {
+    text-align: center;
+}
+#labt-instr div-instr ul {
+    margin-left: 2rem;
+}
+#labt-instr div-instr:nth-of-type(1) div-eg {
+    position: relative;
+    width: 40rem;
+    height: 12rem;
+    flex-shrink: 0;
+    border-top: 1px solid gainsboro;
+    border-bottom: 1px solid gainsboro;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+#labt-instr div-instr:nth-of-type(1) div-eg > span {
+    position: absolute;
+    top: 0.36rem;
+    left: 0.36rem;
+    font-size: 0.64rem;
+}
+#labt-instr div-instr:nth-of-type(1) div-eg div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#labt-instr div-instr:nth-of-type(1) div-eg div span:nth-of-type(1),
+#labt-instr div-instr:nth-of-type(1) div-eg div span:nth-of-type(3) {
+    width: 6rem;
+    height: 2rem;
+    border: 2px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#labt-instr div-instr:nth-of-type(1) div-eg div span:nth-of-type(2) {
+    width: 2rem;
+    height: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#labt-instr div-instr:nth-of-type(2) div-eg {
+    position: relative;
+    width: 40rem;
+    height: 12rem;
+    flex-shrink: 0;
+    border-top: 1px solid gainsboro;
+    border-bottom: 1px solid gainsboro;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.36rem;
+}
+#labt-instr div-instr:nth-of-type(2) div-eg > span {
+    position: absolute;
+    top: 0.36rem;
+    left: 0.36rem;
+    font-size: 0.64rem;
+}
+#labt-instr div-instr:nth-of-type(2) div-eg div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#labt-instr div-instr:nth-of-type(2) div-eg div span:nth-of-type(1),
+#labt-instr div-instr:nth-of-type(2) div-eg div span:nth-of-type(3) {
+    width: 6rem;
+    height: 2rem;
+    border: 2px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#labt-instr div-instr:nth-of-type(2) div-eg div span:nth-of-type(2) {
+    width: 2rem;
+    height: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#labt-instr div-instr:nth-of-type(3) div-eg {
+    position: relative;
+    width: 40rem;
+    height: 12rem;
+    flex-shrink: 0;
+    border-top: 1px solid gainsboro;
+    border-bottom: 1px solid gainsboro;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.36rem;
+}
+#labt-instr div-instr:nth-of-type(3) div-eg > span {
+    position: absolute;
+    top: 0.36rem;
+    left: 0.36rem;
+    font-size: 0.64rem;
+}
+#labt-instr div-instr:nth-of-type(3) div-eg > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    transform: translateY(-0.5rem);
+}
+#labt-instr div-instr:nth-of-type(3) div-eg > div > div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+#labt-instr div-instr:nth-of-type(3) div-eg > div span {
+    width: 6rem;
+    height: 2rem;
+    border: 2px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#labt-instr div-instr:nth-of-type(4) div {
+    position: relative;
+    width: 40rem;
+    height: 14rem;
+    flex-shrink: 0;
+    border-top: 1px solid gainsboro;
+    border-bottom: 1px solid gainsboro;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.36rem;
+}
+#labt-instr div-instr:nth-of-type(4) div ul {
+    width: fit-content;
+}
+#labt-instr nav {
+    width: 40rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 1rem;
+    transform: translateY(-0.5rem);
+}
+#labt-instr nav button {
+    width: 6.4rem;
+    height: 2.4rem;
+    flex-shrink: 0;
+    border: 0;
+    border-radius: 1.2rem;
+    background-color: black;
+    padding-bottom: 0.12rem;
+    font-size: inherit;
+    font-family: inherit;
+    font-weight: inherit;
+    color: white;
+    transition: background-color 0.3s;
+}
+#labt-instr nav button:hover {
+    background-color: gray;
+    cursor: pointer;
+}
+#labt div-cover {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transform: translateY(-0.5rem);
+}
+#labt div-cover p {
+    color: gray;
+    margin-top: 0.5rem;
+}
+#labt div-cover button {
+    width: 6.4rem;
+    height: 2.4rem;
+    border: 0;
+    border-radius: 1.2rem;
+    background-color: black;
+    margin-top: 1.2rem;
+    padding-bottom: 0.12rem;
+    font-size: inherit;
+    font-family: inherit;
+    font-weight: inherit;
+    color: white;
+    transition: background-color 0.3s;
+}
+#labt div-cover button:hover {
+    background-color: gray;
+    cursor: pointer;
+}
+#labt div-fix {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10rem;
+    font-weight: 400;
+    transform: translateY(-1rem);
+}
+#labt div-msg {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transform: translateY(-0.1rem);
+}
+#labt div-msg p {
+    color: gray;
+    margin-top: 0.5rem;
+}
+#labt div-pairs {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+#labt div-pair {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#labt div-pair span:nth-of-type(1),
+#labt div-pair span:nth-of-type(3) {
+    width: 8rem;
+    height: 3rem;
+    flex-shrink: 0;
+    border: 2px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 0.1rem;
+    font-size: 1.4rem;
+}
+#labt div-pair span:nth-of-type(2) {
+    width: 2rem;
+    height: 2rem;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: translateY(-0.1rem);
+}
+#labt div-word {
+    width: 8rem;
+    height: 3rem;
+    flex-shrink: 0;
+    border: 2px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 0.1rem;
+    font-size: 1.4rem;
+    transform: translateY(-0.2rem);
+}
+#labt div-mcq {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    transform: translateY(-0.5rem);
+}
+#labt div-mcq p {
+    font-size: 1.4rem;
+}
+#labt div-mcq div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+#labt div-mcq div button {
+    width: 8rem;
+    height: 3rem;
+    flex-shrink: 0;
+    border: 2px solid black;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 0.1rem;
+    font-size: 1.4rem;
+    font-family: inherit;
+    font-weight: inherit;
+    transition: background-color 0.3s;
+}
+#labt div-mcq div button:hover {
+    background-color: gainsboro;
+    cursor: pointer;
+}
+#labt div-finish {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+#labt div-finish span {
+    font-size: 0.8rem;
+    color: gray;
+}
+#labt div-finish div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0.7rem;
+    gap: 0.4rem;
+}
+#labt div-finish span-bar:nth-of-type(1) {
+    width: 8rem;
+    height: 0.3rem;
+    flex-shrink: 0;
+    border: 0;
+    border-radius: 0.25rem;
+    background-color: green;
+    display: block;
+}
+#labt div-finish span-bar:nth-of-type(2),
+#labt div-finish span-bar:nth-of-type(3),
+#labt div-finish span-bar:nth-of-type(4) {
+    width: 8rem;
+    height: 0.3rem;
+    flex-shrink: 0;
+    border: 0;
+    border-radius: 0.25rem;
+    background-color: gainsboro;
+    display: block;
+}
+#labt div-finish h1 {
+    margin-top: 1rem;
+    font-size: 1.2rem;
+}
+#labt div-finish p {
+    margin-top: 0.5rem;
+    color: gray;
+}
+#labt div-finish button {
+    width: 8rem;
+    height: 2.4rem;
+    border: 0;
+    border-radius: 0.4rem;
+    background-color: black;
+    margin-top: 1rem;
+    padding-bottom: 0.12rem;
+    font-size: inherit;
+    font-family: inherit;
+    font-weight: inherit;
+    color: white;
+    transition: background-color 0.3s;
+}
+#labt div-finish button:hover {
+    background-color: gray;
+    cursor: pointer;
+}
+#nback-instr-2 div-cover {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+#nback-instr-2 div-cover button {
+    width: 6.4rem;
+    height: 2.4rem;
+    border: 0;
+    border-radius: 1.2rem;
+    background-color: black;
+    margin-top: 1.2rem;
+    padding-bottom: 0.12rem;
+    font-size: inherit;
+    font-family: inherit;
+    font-weight: inherit;
+    color: white;
+    transition: background-color 0.3s;
+}
+#nback-instr-2 div-cover button:hover {
+    background-color: gray;
+    cursor: pointer;
+}
+#nback-instr-2 strong {
+    color: firebrick;
+}
+#nback-instr-2 div-instr {
+    width: 40rem;
+    height: 20rem;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 0.3rem;
+    gap: 1rem;
+    transform: translateY(-0.3rem);
+}
+#nback-instr-2 div-instr:nth-of-type(1) div {
+    position: relative;
+    width: 40rem;
+    height: 14rem;
+    flex-shrink: 0;
+    border-top: 1px solid gainsboro;
+    border-bottom: 1px solid gainsboro;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.36rem;
+}
+#nback-instr-2 div-instr:nth-of-type(1) div ul {
+    width: fit-content;
+}
+#nback-instr-2 div-instr:nth-of-type(2) div-eg {
+    position: relative;
+    width: 40rem;
+    height: 10.5rem;
+    flex-shrink: 0;
+    border-top: 1px solid gainsboro;
+    border-bottom: 1px solid gainsboro;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.36rem;
+}
+#nback-instr-2 div-instr:nth-of-type(2) div-eg > span {
+    position: absolute;
+    top: 0.36rem;
+    left: 0.36rem;
+    font-size: 0.64rem;
+}
+#nback-instr-2 div-instr:nth-of-type(2) div-eg div {
+    width: 36rem;
+    height: 2.5rem;
+    flex-shrink: 0;
+    border: 2px solid black;
+    border-radius: 0.4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: whitesmoke;
+}
+#nback-instr-2 div-instr:nth-of-type(2) div-eg p {
+    margin-top: 0.3rem;
+}
+#nback-instr-2 div-instr:nth-of-type(3) div {
+    position: relative;
+    width: 40rem;
+    height: 11.8rem;
+    flex-shrink: 0;
+    border-top: 1px solid gainsboro;
+    border-bottom: 1px solid gainsboro;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.36rem;
+}
+#nback-instr-2 div-instr:nth-of-type(3) div ul {
+    width: fit-content;
+}
+#nback-instr-2 n-back {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#nback-instr-2 n-back div-fix {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10rem;
+    font-weight: 400;
+    transform: translateY(-1rem);
+}
+#nback-instr-2 n-back div-ltr {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 8rem;
+    font-weight: 500;
+    transform: translateY(-0.3rem);
+}
+#nback-instr-2 n-back div-fb {
+    position: absolute;
+    bottom: 0.3rem;
+}
+#nback-instr-2 nav {
+    width: 40rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 1rem;
+    transform: translateY(-0.5rem);
+}
+#nback-instr-2 nav button {
+    width: 6.4rem;
+    height: 2.4rem;
+    flex-shrink: 0;
+    border: 0;
+    border-radius: 1.2rem;
+    background-color: black;
+    padding-bottom: 0.12rem;
+    font-size: inherit;
+    font-family: inherit;
+    font-weight: inherit;
+    color: white;
+    transition: background-color 0.3s;
+}
+#nback-instr-2 nav button:hover {
+    background-color: gray;
+    cursor: pointer;
+}
+#nback-instr-2 nav button:disabled {
+    background-color: gray;
+    cursor: not-allowed;
+}
+#nback-2 div-cover {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transform: translateY(-0.5rem);
+}
+#nback-2 div-cover p {
+    color: gray;
+    margin-top: 0.5rem;
+}
+#nback-2 div-cover span {
+    color: firebrick;
+    margin-top: 0.3rem;
+}
+#nback-2 div-cover button {
+    width: 6.4rem;
+    height: 2.4rem;
+    border: 0;
+    border-radius: 1.2rem;
+    background-color: gray;
+    margin-top: 1.2rem;
+    padding-bottom: 0.12rem;
+    font-size: inherit;
+    font-family: inherit;
+    font-weight: inherit;
+    color: white;
+}
+#nback-2 div-cover button:disabled {
+    cursor: not-allowed;
+}
+#nback-2 div-finish {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+#nback-2 div-finish span {
+    font-size: 0.8rem;
+    color: gray;
+}
+#nback-2 div-finish div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0.7rem;
+    gap: 0.4rem;
+}
+#nback-2 div-finish span-bar:nth-of-type(1),
+#nback-2 div-finish span-bar:nth-of-type(2) {
+    width: 8rem;
+    height: 0.3rem;
+    flex-shrink: 0;
+    border: 0;
+    border-radius: 0.25rem;
+    background-color: green;
+    display: block;
+}
+#nback-2 div-finish span-bar:nth-of-type(3),
+#nback-2 div-finish span-bar:nth-of-type(4) {
+    width: 8rem;
+    height: 0.3rem;
+    flex-shrink: 0;
+    border: 0;
+    border-radius: 0.25rem;
+    background-color: gainsboro;
+    display: block;
+}
+#nback-2 div-finish h1 {
+    margin-top: 1rem;
+    font-size: 1.2rem;
+}
+#nback-2 div-finish p {
+    margin-top: 0.5rem;
+    color: gray;
+}
+#nback-2 div-finish button {
+    width: 8rem;
+    height: 2.4rem;
+    border: 0;
+    border-radius: 0.4rem;
+    background-color: black;
+    margin-top: 1rem;
+    padding-bottom: 0.12rem;
+    font-size: inherit;
+    font-family: inherit;
+    font-weight: inherit;
+    color: white;
+    transition: background-color 0.3s;
+}
+#nback-2 div-finish button:hover {
+    background-color: gray;
+    cursor: pointer;
+}
+#nback-2 {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#nback-2 div-fix {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10rem;
+    font-weight: 400;
+    transform: translateY(-1rem);
+}
+#nback-2 div-ltr {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 8rem;
+    font-weight: 500;
+    transform: translateY(-0.3rem);
+}
+#nback-instr-3 div-cover {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+#nback-instr-3 div-cover button {
+    width: 6.4rem;
+    height: 2.4rem;
+    border: 0;
+    border-radius: 1.2rem;
+    background-color: black;
+    margin-top: 1.2rem;
+    padding-bottom: 0.12rem;
+    font-size: inherit;
+    font-family: inherit;
+    font-weight: inherit;
+    color: white;
+    transition: background-color 0.3s;
+}
+#nback-instr-3 div-cover button:hover {
+    background-color: gray;
+    cursor: pointer;
+}
+#nback-instr-3 strong {
+    color: firebrick;
+}
+#nback-instr-3 div-instr {
+    width: 40rem;
+    height: 20rem;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 0.3rem;
+    gap: 1rem;
+    transform: translateY(-0.3rem);
+}
+#nback-instr-3 div-instr:nth-of-type(1) div {
+    position: relative;
+    width: 40rem;
+    height: 14rem;
+    flex-shrink: 0;
+    border-top: 1px solid gainsboro;
+    border-bottom: 1px solid gainsboro;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.36rem;
+}
+#nback-instr-3 div-instr:nth-of-type(1) div ul {
+    width: fit-content;
+}
+#nback-instr-3 div-instr:nth-of-type(2) div-eg {
+    position: relative;
+    width: 40rem;
+    height: 10.5rem;
+    flex-shrink: 0;
+    border-top: 1px solid gainsboro;
+    border-bottom: 1px solid gainsboro;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.36rem;
+}
+#nback-instr-3 div-instr:nth-of-type(2) div-eg > span {
+    position: absolute;
+    top: 0.36rem;
+    left: 0.36rem;
+    font-size: 0.64rem;
+}
+#nback-instr-3 div-instr:nth-of-type(2) div-eg div {
+    width: 36rem;
+    height: 2.5rem;
+    flex-shrink: 0;
+    border: 2px solid black;
+    border-radius: 0.4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: whitesmoke;
+}
+#nback-instr-3 div-instr:nth-of-type(2) div-eg p {
+    margin-top: 0.3rem;
+}
+#nback-instr-3 div-instr:nth-of-type(3) div {
+    position: relative;
+    width: 40rem;
+    height: 11.8rem;
+    flex-shrink: 0;
+    border-top: 1px solid gainsboro;
+    border-bottom: 1px solid gainsboro;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.36rem;
+}
+#nback-instr-3 div-instr:nth-of-type(3) div ul {
+    width: fit-content;
+}
+#nback-instr-3 n-back {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#nback-instr-3 n-back div-fix {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10rem;
+    font-weight: 400;
+    transform: translateY(-1rem);
+}
+#nback-instr-3 n-back div-ltr {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 8rem;
+    font-weight: 500;
+    transform: translateY(-0.3rem);
+}
+#nback-instr-3 n-back div-fb {
+    position: absolute;
+    bottom: 0.3rem;
+}
+#nback-instr-3 nav {
+    width: 40rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 1rem;
+    transform: translateY(-0.5rem);
+}
+#nback-instr-3 nav button {
+    width: 6.4rem;
+    height: 2.4rem;
+    flex-shrink: 0;
+    border: 0;
+    border-radius: 1.2rem;
+    background-color: black;
+    padding-bottom: 0.12rem;
+    font-size: inherit;
+    font-family: inherit;
+    font-weight: inherit;
+    color: white;
+    transition: background-color 0.3s;
+}
+#nback-instr-3 nav button:hover {
+    background-color: gray;
+    cursor: pointer;
+}
+#nback-instr-3 nav button:disabled {
+    background-color: gray;
+    cursor: not-allowed;
+}
+#nback-3 div-cover {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transform: translateY(-0.5rem);
+}
+#nback-3 div-cover p {
+    color: gray;
+    margin-top: 0.5rem;
+}
+#nback-3 div-cover span {
+    color: firebrick;
+    margin-top: 0.3rem;
+}
+#nback-3 div-cover button {
+    width: 6.4rem;
+    height: 2.4rem;
+    border: 0;
+    border-radius: 1.2rem;
+    background-color: gray;
+    margin-top: 1.2rem;
+    padding-bottom: 0.12rem;
+    font-size: inherit;
+    font-family: inherit;
+    font-weight: inherit;
+    color: white;
+}
+#nback-3 div-cover button:disabled {
+    cursor: not-allowed;
+}
+#nback-3 div-finish {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+#nback-3 div-finish span {
+    font-size: 0.8rem;
+    color: gray;
+}
+#nback-3 div-finish div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0.7rem;
+    gap: 0.4rem;
+}
+#nback-3 div-finish span-bar:nth-of-type(1),
+#nback-3 div-finish span-bar:nth-of-type(2),
+#nback-3 div-finish span-bar:nth-of-type(3) {
+    width: 8rem;
+    height: 0.3rem;
+    flex-shrink: 0;
+    border: 0;
+    border-radius: 0.25rem;
+    background-color: green;
+    display: block;
+}
+#nback-3 div-finish span-bar:nth-of-type(4) {
+    width: 8rem;
+    height: 0.3rem;
+    flex-shrink: 0;
+    border: 0;
+    border-radius: 0.25rem;
+    background-color: gainsboro;
+    display: block;
+}
+#nback-3 div-finish h1 {
+    margin-top: 1rem;
+    font-size: 1.2rem;
+}
+#nback-3 div-finish p {
+    margin-top: 0.5rem;
+    color: gray;
+}
+#nback-3 div-finish button {
+    width: 8rem;
+    height: 2.4rem;
+    border: 0;
+    border-radius: 0.4rem;
+    background-color: black;
+    margin-top: 1rem;
+    padding-bottom: 0.12rem;
+    font-size: inherit;
+    font-family: inherit;
+    font-weight: inherit;
+    color: white;
+    transition: background-color 0.3s;
+}
+#nback-3 div-finish button:hover {
+    background-color: gray;
+    cursor: pointer;
+}
+#nback-3 {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#nback-3 div-fix {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10rem;
+    font-weight: 400;
+    transform: translateY(-1rem);
+}
+#nback-3 div-ltr {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 8rem;
+    font-weight: 500;
+    transform: translateY(-0.3rem);
+}
+#pal-instr div-cover {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+#pal-instr div-cover h1 {
+    color: white;
+}
+#pal-instr div-cover button {
+    width: 6.4rem;
+    height: 2.4rem;
+    border: 0;
+    border-radius: 1.2rem;
+    background-color: white;
+    margin-top: 1.2rem;
+    padding-bottom: 0.12rem;
+    font-size: inherit;
+    font-family: inherit;
+    font-weight: inherit;
+    color: black;
+    transition: background-color 0.3s;
+}
+#pal-instr div-cover button:hover {
+    background-color: darkgray;
+    cursor: pointer;
+}
+#pal-instr div-instr {
+    width: 40rem;
+    height: 20rem;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 0.3rem;
+    gap: 1rem;
+    transform: translateY(-0.3rem);
+}
+#pal-instr div-instr h1 {
+    color: white;
+}
+#pal-instr div-instr p {
+    text-align: center;
+    color: white;
+}
+#pal-instr div-instr:nth-of-type(1) div-eg {
+    position: relative;
+    width: 40rem;
+    height: 12rem;
+    flex-shrink: 0;
+    border-top: 1px solid #505050;
+    border-bottom: 1px solid #505050;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 3.2rem;
+}
+#pal-instr div-instr:nth-of-type(1) div-eg > span {
+    position: absolute;
+    top: 0.36rem;
+    left: 0.36rem;
+    font-size: 0.64rem;
+    color: white;
+}
+#pal-instr div-instr:nth-of-type(1) div-eg div-block {
+    width: 9rem;
+    height: 9rem;
+    flex-shrink: 0;
+    border: 4px solid dimgray;
+    border-radius: 0.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#pal-instr div-instr:nth-of-type(1) div-eg div-grid {
+    width: 7.5rem;
+    height: 7.5rem;
+    flex-shrink: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 0.5rem;
+}
+#pal-instr div-instr:nth-of-type(1) div-eg div-grid span {
+    border-radius: 0.15rem;
+    background-color: dimgray;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: white;
+}
+#pal-instr div-instr:nth-of-type(1) div-eg div-grid span b {
+    transform: translateY(-0.1rem);
+}
+#pal-instr div-instr:nth-of-type(1) div-eg div-arrow {
+    width: 3rem;
+    text-align: center;
+    color: white;
+}
+#pal-instr div-instr:nth-of-type(1) div-eg div-more {
+    width: 3.5rem;
+    text-align: center;
+    color: white;
+}
+#pal-instr div-instr:nth-of-type(2) div-eg {
+    position: relative;
+    width: 40rem;
+    height: 12rem;
+    flex-shrink: 0;
+    border-top: 1px solid #505050;
+    border-bottom: 1px solid #505050;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#pal-instr div-instr:nth-of-type(2) div-eg > span {
+    position: absolute;
+    top: 0.36rem;
+    left: 0.36rem;
+    font-size: 0.64rem;
+    color: white;
+}
+#pal-instr div-instr:nth-of-type(2) div-eg div-block {
+    width: 9rem;
+    height: 9rem;
+    flex-shrink: 0;
+    border: 4px solid dimgray;
+    border-radius: 0.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#pal-instr div-instr:nth-of-type(2) div-eg div-grid {
+    width: 7.5rem;
+    height: 7.5rem;
+    flex-shrink: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 0.5rem;
+}
+#pal-instr div-instr:nth-of-type(2) div-eg div-grid span {
+    border-radius: 0.15rem;
+    background-color: dimgray;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: white;
+}
+#pal-instr div-instr:nth-of-type(2) div-eg div-grid span-ctr {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: white;
+}
+#pal-instr div-instr:nth-of-type(2) div-eg div-grid span-ctr b {
+    transform: translateY(-0.1rem);
+}
+#pal-instr div-instr:nth-of-type(2) div-eg div-grid span-cor {
+    border-radius: 0.2rem;
+    background-color: darkgreen;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: lightgreen;
+}
+#pal-instr div-instr:nth-of-type(2) div-eg div-grid span-cor b {
+    transform: translateY(-0.1rem);
+}
+#pal-instr div-instr:nth-of-type(2) div-eg div-arrow {
+    width: 3rem;
+    text-align: center;
+    color: white;
+}
+#pal-instr div-instr:nth-of-type(3) div-eg {
+    position: relative;
+    width: 40rem;
+    height: 12rem;
+    flex-shrink: 0;
+    border-top: 1px solid #505050;
+    border-bottom: 1px solid #505050;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 3.2rem;
+}
+#pal-instr div-instr:nth-of-type(3) div-eg > span {
+    position: absolute;
+    top: 0.36rem;
+    left: 0.36rem;
+    font-size: 0.64rem;
+    color: white;
+}
+#pal-instr div-instr:nth-of-type(3) div-eg div-block {
+    width: 9rem;
+    height: 9rem;
+    flex-shrink: 0;
+    border: 4px solid dimgray;
+    border-radius: 0.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#pal-instr div-instr:nth-of-type(3) div-eg div-grid {
+    width: 7.5rem;
+    height: 7.5rem;
+    flex-shrink: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 0.5rem;
+}
+#pal-instr div-instr:nth-of-type(3) div-eg div-grid span {
+    border-radius: 0.15rem;
+    background-color: dimgray;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: white;
+}
+#pal-instr div-instr:nth-of-type(3) div-eg div-grid span b {
+    transform: translateY(-0.1rem);
+}
+#pal-instr div-instr:nth-of-type(3) div-eg div-arrow {
+    width: 3rem;
+    text-align: center;
+    color: white;
+}
+#pal-instr div-instr:nth-of-type(3) div-eg div-more {
+    width: 3.5rem;
+    text-align: center;
+    color: white;
+}
+#pal-instr div-instr:nth-of-type(4) div-eg {
+    position: relative;
+    width: 40rem;
+    height: 12rem;
+    flex-shrink: 0;
+    border-top: 1px solid #505050;
+    border-bottom: 1px solid #505050;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 3.2rem;
+}
+#pal-instr div-instr:nth-of-type(4) div-eg > span {
+    position: absolute;
+    top: 0.36rem;
+    left: 0.36rem;
+    font-size: 0.64rem;
+    color: white;
+}
+#pal-instr div-instr:nth-of-type(4) div-eg div-block {
+    width: 9rem;
+    height: 9rem;
+    flex-shrink: 0;
+    border: 4px solid dimgray;
+    border-radius: 0.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#pal-instr div-instr:nth-of-type(4) div-eg div-grid {
+    width: 7.5rem;
+    height: 7.5rem;
+    flex-shrink: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 0.5rem;
+}
+#pal-instr div-instr:nth-of-type(4) div-eg div-grid span {
+    border-radius: 0.15rem;
+    background-color: dimgray;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: white;
+}
+#pal-instr div-instr:nth-of-type(4) div-eg div-grid span b {
+    transform: translateY(-0.1rem);
+}
+#pal-instr div-instr:nth-of-type(4) div-eg div-arrow {
+    width: 3rem;
+    text-align: center;
+    color: white;
+}
+#pal-instr div-instr:nth-of-type(4) div-eg div-more {
+    width: 3.5rem;
+    text-align: center;
+    color: white;
+}
+#pal-instr div-instr:nth-of-type(4) div-eg div-grid span-cor {
+    border-radius: 0.2rem;
+    background-color: darkgreen;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: lightgreen;
+}
+#pal-instr div-instr:nth-of-type(4) div-eg div-grid span-cor b {
+    transform: translateY(-0.1rem);
+}
+#pal-instr div-instr:nth-of-type(5) div {
+    position: relative;
+    width: 40rem;
+    height: 11.8rem;
+    flex-shrink: 0;
+    border-top: 1px solid #505050;
+    border-bottom: 1px solid #505050;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.36rem;
+}
+#pal-instr div-instr:nth-of-type(5) div ul {
+    width: fit-content;
+    color: white;
+}
+#pal-instr nav {
+    width: 40rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 1rem;
+    transform: translateY(-0.5rem);
+}
+#pal-instr nav button {
+    width: 6.4rem;
+    height: 2.4rem;
+    flex-shrink: 0;
+    border: 0;
+    border-radius: 1.2rem;
+    background-color: white;
+    padding-bottom: 0.12rem;
+    font-size: inherit;
+    font-family: inherit;
+    font-weight: inherit;
+    color: black;
+    transition: background-color 0.3s;
+}
+#pal-instr nav button:hover {
+    background-color: darkgray;
+    cursor: pointer;
+}
+#pal div-cover {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transform: translateY(-0.5rem);
+}
+#pal div-cover h1 {
+    color: white;
+}
+#pal div-cover p {
+    color: gray;
+    margin-top: 0.5rem;
+}
+#pal div-cover button {
+    width: 6.4rem;
+    height: 2.4rem;
+    border: 0;
+    border-radius: 1.2rem;
+    background-color: white;
+    margin-top: 1.2rem;
+    padding-bottom: 0.12rem;
+    font-size: inherit;
+    font-family: inherit;
+    font-weight: inherit;
+    color: black;
+    transition: background-color 0.3s;
+}
+#pal div-cover button:hover {
+    background-color: gray;
+    cursor: pointer;
+}
+#pal div-msg {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transform: translateY(-0.1rem);
+}
+#pal div-msg h1 {
+    color: white;
+}
+#pal div-msg p {
+    color: gray;
+    margin-top: 0.5rem;
+}
+#pal div-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 7rem);
+    grid-template-rows: repeat(3, 7rem);
+    gap: 1rem;
+}
+#pal div-grid button:disabled {
+    border: 0;
+    background-color: transparent;
+}
+#pal div-grid div-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#pal div-grid div-center span-fix {
+    font-size: 10rem;
+    font-weight: 400;
+    color: white;
+    transform: translateY(-1rem);
+}
+#pal div-grid button {
+    font-size: inherit;
+    font-family: inherit;
+    font-weight: inherit;
+    color: white;
+}
+#pal div-grid button:enabled {
+    border: 4px solid lightgray;
+    border-radius: 0.36rem;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s;
+}
+#pal div-grid button:enabled:hover {
+    background-color: dimgray;
+    cursor: pointer;
+}
+#pal div-grid button:enabled::after {
+    content: "";
+    width: 4rem;
+    height: 4rem;
+    border-radius: 0.24rem;
+    background-color: lightgray;
+    display: block;
+}
+#pal div-grid button span {
+    width: 100%;
+    height: 100%;
+    border-radius: 0.36rem;
+    background-color: dimgray;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#pal div-center img,
+#pal div-grid button img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    image-rendering: pixelated;
+}
+#pal div-finish {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transform: translateY(-1rem);
+}
+#pal div-finish span-tick {
+    width: 4rem;
+    height: 4rem;
+    flex-shrink: 0;
+    border: 0.35rem solid green;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 0.15rem;
+    font-size: 2.5rem;
+    color: green;
+}
+#pal div-finish span {
+    margin-top: 0.6rem;
+    font-size: 0.8rem;
+    color: gray;
+}
+#pal div-finish div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0.7rem;
+    gap: 0.4rem;
+}
+#pal div-finish span-bar:nth-of-type(1),
+#pal div-finish span-bar:nth-of-type(2),
+#pal div-finish span-bar:nth-of-type(3),
+#pal div-finish span-bar:nth-of-type(4) {
+    width: 8rem;
+    height: 0.3rem;
+    flex-shrink: 0;
+    border: 0;
+    border-radius: 0.25rem;
+    background-color: green;
+    display: block;
+}
+#pal div-finish h1 {
+    margin-top: 1rem;
+    font-size: 1.2rem;
+}
+#pal div-finish p {
+    margin-top: 0.5rem;
+    color: gray;
+}
+#pal div-finish button {
+    width: 8rem;
+    height: 2.4rem;
+    border: 0;
+    border-radius: 0.4rem;
+    background-color: black;
+    margin-top: 1rem;
+    padding-bottom: 0.12rem;
+    font-size: 0.85rem;
+    font-family: inherit;
+    font-weight: inherit;
+    color: white;
+    transition: background-color 0.3s;
+}
+#pal div-finish button:hover {
+    background-color: gray;
+    cursor: pointer;
+}

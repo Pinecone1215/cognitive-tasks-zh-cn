@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+    <head>
+        <meta charset="UTF-8">
+        <title>认知与记忆测验</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link href="css/index.css" rel="stylesheet">
+        <script src="js/config.js" defer></script>
+        <script src="js/labt_easy.js" defer></script>
+        <script src="js/labt_difficult.js" defer></script>
+        <script src="js/pal_trials.js" defer></script>
+        <script src="js/index.js" defer></script>
+    </head>
+    <body>
+        <main>
+            <div id="env">
+                <h1>实验环境确认</h1>
+                <h2>在开始实验之前，请确认您符合以下条件</h2>
+                <div-line></div-line>
+                <div-input>
+                    <label>
+                        <input type="checkbox" name="env">
+                        <span>我目前处于安静且不易受到干扰的环境中。</span>
+                    </label>
+                    <label>
+                        <input type="checkbox" name="env">
+                        <span>我正在使用台式电脑或笔记本电脑完成本实验。</span>
+                    </label>
+                    <label>
+                        <input type="checkbox" name="env">
+                        <span>我能够清楚地看见屏幕上的文字和图形。</span>
+                    </label>
+                </div-input>
+                <button id="env-btn" disabled>继续</button>
+            </div>
+            <div id="stai" hidden>
+                <h1>状态焦虑量表</h1>
+                <p>请仔细阅读以下每项陈述，并选择最符合您此时此刻感受的选项，每道题目只能选择一个答案。答案没有对错之分，请尽可能如实回答，不必在任何一道题目上花费过多时间。</p>
+                <div-line></div-line>
+                <div>
+                    <div-input>
+                        <p>1. 我感到平静。</p>
+                        <label><input type="radio" name="stai-01" value="1"><span>完全没有</span></label>
+                        <label><input type="radio" name="stai-01" value="2"><span>有一点</span></label>
+                        <label><input type="radio" name="stai-01" value="3"><span>大致上</span></label>
+                        <label><input type="radio" name="stai-01" value="4"><span>非常明显</span></label>
+                    </div-input>
+                    <div-line></div-line>
+                    <div-input>
+                        <p>2. 我感到安心。</p>
+                        <label><input type="radio" name="stai-02" value="1"><span>完全没有</span></label>
+                        <label><input type="radio" name="stai-02" value="2"><span>有一点</span></label>
+                        <label><input type="radio" name="stai-02" value="3"><span>大致上</span></label>
+                        <label><input type="radio" name="stai-02" value="4"><span>非常明显</span></label>
+                    </div-input>
+                    <div-line></div-line>
+                    <div-input>
+                        <p>3. 我感到紧张。</p>
+                        <label><input type="radio" name="stai-03" value="1"><span>完全没有</span></label>
+                        <label><input type="radio" name="stai-03" value="2"><span>有一点</span></label>
+                        <label><input type="radio" name="stai-03" value="3"><span>大致上</span></label>
+                        <label><input type="radio" name="stai-03" value="4"><span>非常明显</span></label>
+                    </div-input>
+                    <div-line></div-line>
+                    <div-input>
+                        <p>4. 我感到身心紧绷。</p>
+                        <label><input type="radio" name="stai-04" value="1"><span>完全没有</span></label>
+                        <label><input type="radio" name="stai-04" value="2"><span>有一点</span></label>
+                        <label><input type="radio" name="stai-04" value="3"><span>大致上</span></label>
+                        <label><input type="radio" name="stai-04" value="4"><span>非常明显</span></label>
+                    </div-input>
+                    <div-line></div-line>
+                    <div-input>
+                        <p>5. 我感到轻松自在。</p>
+                        <label><input type="radio" name="stai-05" value="1"><span>完全没有</span></label>
+                        <label><input type="radio" name="stai-05" value="2"><span>有一点</span></label>
+                        <label><input type="radio" name="stai-05" value="3"><span>大致上</span></label>
+                        <label><input type="radio" name="stai-05" value="4"><span>非常明显</span></label>
+                    </div-input>
+                    <div-line></div-line>
+                    <div-input>
+                        <p>6. 我感到心烦。</p>
+                        <label><input type="radio" name="stai-06" value="1"><span>完全没有</span></label>
+                        <label><input type="radio" name="stai-06" value="2"><span>有一点</span></label>
+                        <label><input type="radio" name="stai-06" value="3"><span>大致上</span></label>
+                        <label><input type="radio" name="stai-06" value="4"><span>非常明显</span></label>
+                    </div-input>
+                    <div-line></div-line>
+                    <div-input>
+                        <p>7. 我目前正担心可能会发生不好的事情。</p>
+                        <label><input type="radio" name="stai-07" value="1"><span>完全没有</span></label>
+                        <label><input type="radio" name="stai-07" value="2"><span>有一点</span></label>
+                        <label><input type="radio" name="stai-07" value="3"><span>大致上</span></label>
+                        <label><input type="radio" name="stai-07" value="4"><span>非常明显</span></label>
+                    </div-input>
+                    <div-line></div-line>
+                    <div-input>
+                        <p>8. 我感到满足。</p>
+                        <label><input type="radio" name="stai-08" value="1"><span>完全没有</span></label>
+                        <label><input type="radio" name="stai-08" value="2"><span>有一点</span></label>
+                        <label><input type="radio" name="stai-08" value="3"><span>大致上</span></label>
+                        <label><input type="radio" name="stai-08" value="4"><span>非常明显</span></label>
+                    </div-input>
+                    <div-line></div-line>
+                    <div-input>
+                        <p>9. 我感到害怕。</p>
+                        <label><input type="radio" name="stai-09" value="1"><span>完全没有</span></label>
+                        <label><input type="radio" name="stai-09" value="2"><span>有一点</span></label>
+                        <label><input type="radio" name="stai-09" value="3"><span>大致上</span></label>
+                        <label><input type="radio" name="stai-09" value="4"><span>非常明显</span></label>
+                    </div-input>
+                    <div-line></div-line>
+                    <div-input>
+                        <p>10. 我感到不自在。</p>
+                        <label><input type="radio" name="stai-10" value="1"><span>完全没有</span></label>
+                        <label><input type="radio" name="stai-10" value="2"><span>有一点</span></label>
+                        <label><input type="radio" name="stai-10" value="3"><span>大致上</span></label>
+                        <label><input type="radio" name="stai-10" value="4"><span>非常明显</span></label>
+                    </div-input>
+                    <div-line></div-line>
+                    <div-input>
+                        <p>11. 我对自己有信心。</p>
+                        <label><input type="radio" name="stai-11" value="1"><span>完全没有</span></label>
+                        <label><input type="radio" name="stai-11" value="2"><span>有一点</span></label>
+                        <label><input type="radio" name="stai-11" value="3"><span>大致上</span></label>
+                        <label><input type="radio" name="stai-11" value="4"><span>非常明显</span></label>
+                    </div-input>
+                    <div-line></div-line>
+                    <div-input>
+                        <p>12. 我感到紧张不安。</p>
+                        <label><input type="radio" name="stai-12" value="1"><span>完全没有</span></label>
+                        <label><input type="radio" name="stai-12" value="2"><span>有一点</span></label>
+                        <label><input type="radio" name="stai-12" value="3"><span>大致上</span></label>
+                        <label><input type="radio" name="stai-12" value="4"><span>非常明显</span></label>
+                    </div-input>
+                    <div-line></div-line>
+                    <div-input>
+                        <p>13. 我感到心神不宁。</p>
+                        <label><input type="radio" name="stai-13" value="1"><span>完全没有</span></label>
+                        <label><input type="radio" name="stai-13" value="2"><span>有一点</span></label>
+                        <label><input type="radio" name="stai-13" value="3"><span>大致上</span></label>
+                        <label><input type="radio" name="stai-13" value="4"><span>非常明显</span></label>
+                    </div-input>
+                    <div-line></div-line>
+                    <div-input>
+                        <p>14. 我感到难以下决定。</p>
+                        <label><input type="radio" name="stai-14" value="1"><span>完全没有</span></label>
+                        <label><input type="radio" name="stai-14" value="2"><span>有一点</span></label>
+                        <label><input type="radio" name="stai-14" value="3"><span>大致上</span></label>
+                        <label><input type="radio" name="stai-14" value="4"><span>非常明显</span></label>
+                    </div-input>
+                    <div-line></div-line>
+                    <div-input>
+                        <p>15. 我感到放松。</p>
+                        <label><input type="radio" name="stai-15" value="1"><span>完全没有</span></label>
+                        <label><input type="radio" name="stai-15" value="2"><span>有一点</span></label>
+                        <label><input type="radio" name="stai-15" value="3"><span>大致上</span></label>
+                        <label><input type="radio" name="stai-15" value="4"><span>非常明显</span></label>
+                    </div-input>
+                    <div-line></div-line>
+                    <div-input>
+                        <p>16. 我感到心满意足。</p>
+                        <label><input type="radio" name="stai-16" value="1"><span>完全没有</span></label>
+                        <label><input type="radio" name="stai-16" value="2"><span>有一点</span></label>
+                        <label><input type="radio" name="stai-16" value="3"><span>大致上</span></label>
+                        <label><input type="radio" name="stai-16" value="4"><span>非常明显</span></label>
+                    </div-input>
+                    <div-line></div-line>
+                    <div-input>
+                        <p>17. 我感到担心。</p>
+                        <label><input type="radio" name="stai-17" value="1"><span>完全没有</span></label>
+                        <label><input type="radio" name="stai-17" value="2"><span>有一点</span></label>
+                        <label><input type="radio" name="stai-17" value="3"><span>大致上</span></label>
+                        <label><input type="radio" name="stai-17" value="4"><span>非常明显</span></label>
+                    </div-input>
+                    <div-line></div-line>
+                    <div-input>
+                        <p>18. 我感到困惑。</p>
+                        <label><input type="radio" name="stai-18" value="1"><span>完全没有</span></label>
+                        <label><input type="radio" name="stai-18" value="2"><span>有一点</span></label>
+                        <label><input type="radio" name="stai-18" value="3"><span>大致上</span></label>
+                        <label><input type="radio" name="stai-18" value="4"><span>非常明显</span></label>
+                    </div-input>
+                    <div-line></div-line>
+                    <div-input>
+                        <p>19. 我感到安定。</p>
+                        <label><input type="radio" name="stai-19" value="1"><span>完全没有</span></label>
+                        <label><input type="radio" name="stai-19" value="2"><span>有一点</span></label>
+                        <label><input type="radio" name="stai-19" value="3"><span>大致上</span></label>
+                        <label><input type="radio" name="stai-19" value="4"><span>非常明显</span></label>
+                    </div-input>
+                    <div-line></div-line>
+                    <div-input>
+                        <p>20. 我感到愉快。</p>
+                        <label><input type="radio" name="stai-20" value="1"><span>完全没有</span></label>
+                        <label><input type="radio" name="stai-20" value="2"><span>有一点</span></label>
+                        <label><input type="radio" name="stai-20" value="3"><span>大致上</span></label>
+                        <label><input type="radio" name="stai-20" value="4"><span>非常明显</span></label>
+                    </div-input>
+                </div>
+                <button id="stai-btn" disabled>继续</button>
+            </div>
+            <div id="labt-instr" hidden>
+                <div-cover>
+                    <h1>LABT 测验说明</h1>
+                    <button>开始</button>
+                </div-cover>
+                <div-instr hidden>
+                    <h1>步骤一 : 记住词语配对</h1>
+                    <p>
+                        画面上会出现 4 组词语配对。请尽量记住所有的词语配对，之后会测验其中一组。
+                    </p>
+                    <div-eg>
+                        <span>范例</span>
+                        <div><span>钢琴</span><span>-</span><span>云朵</span></div>
+                        <div><span>草地</span><span>-</span><span>咖啡</span></div>
+                        <div><span>农场</span><span>-</span><span>窗帘</span></div>
+                        <div><span>石头</span><span>-</span><span>风筝</span></div>
+                    </div-eg>
+                </div-instr>
+                <div-instr hidden>
+                    <h1>步骤二 : 忽略单独出现的词语</h1>
+                    <p>
+                        接下来，画面会依序出现 2 个单独词语。这些词语并不重要，您不需要记住它们。
+                    </p>
+                    <div-eg>
+                        <span>范例</span>
+                        <div><span>椅子</span><span style="color: green;">➔</span><span>苹果</span></div>
+                    </div-eg>
+                </div-instr>
+                <div-instr hidden>
+                    <h1>步骤三 : 回答问题</h1>
+                    <p>
+                        画面上会出现一道题目。请尽快地选出正确答案，您最多有 8 秒的作答时间。
+                    </p>
+                    <div-eg>
+                        <span>范例</span>
+                        <div>
+                            <p>请选择与「草地」正确配对的词语</p>
+                            <div><span>咖啡<b style="color: green;">&nbsp;✔</b></span><span>农场</span><span>公园</span></div>
+                        </div>
+                    </div-eg>
+                </div-instr>
+                <div-instr hidden>
+                    <h1>最后提醒</h1>
+                    <div>
+                        <ul>
+                            <li>三个选项可能都很熟悉，请选出与题目词语配对的词。</li>
+                            <li>每个回合开始前，画面中央会出现十字(+)。</li>
+                            <li>测验即将开始，请保持专注并尽力回答。</li>
+                        </ul>
+                    </div>
+                </div-instr>
+                <nav hidden>
+                    <button>上一页</button>
+                    <span></span>
+                    <button>下一页</button>
+                </nav>
+            </div>
+            <div id="labt" hidden>
+                <div-cover>
+                    <h1>LABT 测验即将开始</h1>
+                    <p>测验期间请保持专注，请勿切换至其他标签页</p>
+                    <button>开始测验</button>
+                </div-cover>
+                <div-fix hidden>+</div-fix>
+                <div-msg hidden>
+                    <h1></h1>
+                    <p></p>
+                </div-msg>
+                <div-pairs hidden>
+                    <div-pair>
+                        <span></span>
+                        <span>-</span>
+                        <span></span>
+                    </div-pair>
+                    <div-pair>
+                        <span></span>
+                        <span>-</span>
+                        <span></span>
+                    </div-pair>
+                    <div-pair>
+                        <span></span>
+                        <span>-</span>
+                        <span></span>
+                    </div-pair>
+                    <div-pair>
+                        <span></span>
+                        <span>-</span>
+                        <span></span>
+                    </div-pair>
+                </div-pairs>
+                <div-word hidden></div-word>
+                <div-mcq hidden>
+                    <p>请选择与「<span></span>」正确配对的词语</p>
+                    <div>
+                        <button></button>
+                        <button></button>
+                        <button></button>
+                    </div>
+                </div-mcq>
+                <div-finish hidden>
+                    <span>测验进度 : 1 / 4</span>
+                    <div>
+                        <span-bar></span-bar>
+                        <span-bar></span-bar>
+                        <span-bar></span-bar>
+                        <span-bar></span-bar>
+                    </div>
+                    <h1>第一阶段测验已完成</h1>
+                    <p>请稍作休息，准备进入下一阶段</p>
+                    <button>继续测验</button>
+                </div-finish>
+            </div>
+            <div id="nback-instr-2" hidden>
+                <div-cover>
+                    <h1>字母 <strong>2</strong>-Back 测验说明</h1>
+                    <button>开始</button>
+                </div-cover>
+                <div-instr hidden>
+                    <h1>欢迎参加字母 <strong>2</strong>-Back 测验！</h1>
+                    <div>
+                        <ul>
+                            <li>这项测验中，屏幕会依序显示不同字母，每个字母会显示几秒钟。</li>
+                            <li>您需要判断目前显示的字母，是否与前面第 <strong>2</strong> 个显示的字母相同。</li>
+                        </ul>
+                    </div>
+                </div-instr>
+                <div-instr hidden>
+                    <h1><strong>2</strong>-Back 规则说明</h1>
+                    <p>屏幕上每显示一个字母时，请判断它是否与<strong>前面第 2 个显示的字母相同</strong>。如果<strong>相同</strong>，请按下键盘上的 <strong>F</strong> 键。如果<strong>不同</strong>，请按下键盘上的 <strong>J</strong> 键。 范例如下：</p>
+                    <div-eg>
+                        <span>范例</span>
+                        <div><span>M N <strong>M</strong> C N P Q <strong>P</strong></span></div>
+                        <p>当显示<strong>红色</strong>的字母时，应按 F 键；其余字母应按 J 键。</p>
+                    </div-eg>
+                </div-instr>
+                <div-instr hidden>
+                    <h1>请注意</h1>
+                    <p>接下来您将先进行练习。</p>
+                    <div>
+                        <ul>
+                            <li>准备好后，请按键盘上的<strong>空格键</strong>开始练习。</li>
+                            <li>过程中，每个字母显示时都需要作答。相同请按 F 键，不同请按 J 键。</li>
+                        </ul>
+                    </div>
+                </div-instr>
+                <n-back hidden>
+                    <div-fix hidden>+</div-fix>
+                    <div-ltr hidden></div-ltr>
+                    <div-fb hidden></div-fb>
+                </n-back>
+                <nav hidden>
+                    <button>上一页</button>
+                    <span></span>
+                    <button>下一页</button>
+                </nav>
+            </div>
+            <div id="nback-2" hidden>
+                <div-cover>
+                    <h1>2-Back 测验即将开始</h1>
+                    <p>测验期间请保持专注，请勿切换至其他标签页</p>
+                    <span>注意 : 正式测验不会提示答对与否</span>
+                    <button disabled>空格键</button>
+                </div-cover>
+                <div-fix hidden>+</div-fix>
+                <div-ltr hidden></div-ltr>
+                <div-finish hidden>
+                    <span>测验进度 : 2 / 4</span>
+                    <div>
+                        <span-bar></span-bar>
+                        <span-bar></span-bar>
+                        <span-bar></span-bar>
+                        <span-bar></span-bar>
+                    </div>
+                    <h1>第二阶段测验已完成</h1>
+                    <p>请稍作休息，准备进入下一阶段</p>
+                    <button>继续测验</button>
+                </div-finish>
+            </div>
+            <div id="nback-instr-3" hidden>
+                <div-cover>
+                    <h1>字母 <strong>3</strong>-Back 测验说明</h1>
+                    <button>开始</button>
+                </div-cover>
+                <div-instr hidden>
+                    <h1>欢迎参加字母 <strong>3</strong>-Back 测验！</h1>
+                    <div>
+                        <ul>
+                            <li>这项测验中，屏幕会依序显示不同字母，每个字母会显示几秒钟。</li>
+                            <li>您需要判断目前显示的字母，是否与前面第 <strong>3</strong> 个显示的字母相同。</li>
+                        </ul>
+                    </div>
+                </div-instr>
+                <div-instr hidden>
+                    <h1><strong>3</strong>-Back 规则说明</h1>
+                    <p>屏幕上每显示一个字母时，请判断它是否与<strong>前面第 3 个显示的字母相同</strong>。如果<strong>相同</strong>，请按下键盘上的 <strong>F</strong> 键。如果<strong>不同</strong>，请按下键盘上的 <strong>J</strong> 键。 范例如下：</p>
+                    <div-eg>
+                        <span>范例</span>
+                        <div><span>M N B <strong>M</strong> <strong>N</strong> P Q R <strong>P</strong></span></div>
+                        <p>当显示<strong>红色</strong>的字母时，应按 F 键；其余字母应按 J 键。</p>
+                    </div-eg>
+                </div-instr>
+                <div-instr hidden>
+                    <h1>请注意</h1>
+                    <p>接下来您将先进行练习。</p>
+                    <div>
+                        <ul>
+                            <li>准备好后，请按键盘上的<strong>空格键</strong>开始练习。</li>
+                            <li>过程中，每个字母显示时都需要作答。相同请按 F 键，不同请按 J 键。</li>
+                        </ul>
+                    </div>
+                </div-instr>
+                <n-back hidden>
+                    <div-fix hidden>+</div-fix>
+                    <div-ltr hidden></div-ltr>
+                    <div-fb hidden></div-fb>
+                </n-back>
+                <nav hidden>
+                    <button>上一页</button>
+                    <span></span>
+                    <button>下一页</button>
+                </nav>
+            </div>
+            <div id="nback-3" hidden>
+                <div-cover>
+                    <h1>3-Back 测验即将开始</h1>
+                    <p>测验期间请保持专注，请勿切换至其他标签页</p>
+                    <span>注意 : 正式测验不会提示答对与否</span>
+                    <button disabled>空格键</button>
+                </div-cover>
+                <div-fix hidden>+</div-fix>
+                <div-ltr hidden></div-ltr>
+                <div-finish hidden>
+                    <span>测验进度 : 3 / 4</span>
+                    <div>
+                        <span-bar></span-bar>
+                        <span-bar></span-bar>
+                        <span-bar></span-bar>
+                        <span-bar></span-bar>
+                    </div>
+                    <h1>第三阶段测验已完成</h1>
+                    <p>请稍作休息，准备进入下一阶段</p>
+                    <button>继续测验</button>
+                </div-finish>
+            </div>
+            <div id="pal-instr" hidden>
+                <div-cover>
+                    <h1>PAL 测验说明</h1>
+                    <button>开始</button>
+                </div-cover>
+                <div-instr hidden>
+                    <h1>学习阶段</h1>
+                    <p>六个不同的图形会依次出现在不同位置，请记住图形与位置的对应关系。</p>
+                    <div-eg>
+                        <span>范例</span>
+                        <div-block>
+                            <div-grid>
+                                <span></span>
+                                <span></span>
+                                <span><b>✿</b></span>
+                                <span></span>
+                                <span-ctr></span-ctr>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div-grid>
+                        </div-block>
+                        <div-arrow>➔</div-arrow>
+                        <div-block>
+                            <div-grid>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span-ctr></span-ctr>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span><b>⬟</b></span>
+                            </div-grid>
+                        </div-block>
+                        <div-arrow>➔</div-arrow>
+                        <div-block>
+                            <div-grid>
+                                <span><b>✚</b></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span-ctr></span-ctr>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div-grid>
+                        </div-block>
+                        <div-more>. . .</div-more>
+                    </div-eg>
+                </div-instr>
+                <div-instr hidden>
+                    <h1>测验阶段</h1>
+                    <p>先前看过的图形会依次出现在屏幕中央，请尽快选择该图形在学习阶段出现的位置。</p>
+                    <div-eg>
+                        <span>范例 : 5 秒钟作答时间</span>
+                        <div-block>
+                            <div-grid>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span-ctr><b>✿</b></span-ctr>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div-grid>
+                        </div-block>
+                        <div-arrow>➔</div-arrow>
+                        <div-block>
+                            <div-grid>
+                                <span></span>
+                                <span></span>
+                                <span-cor><b>✔</b></span-cor>
+                                <span></span>
+                                <span-ctr><b>✿</b></span-ctr>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div-grid>
+                        </div-block>
+                    </div-eg>
+                </div-instr>
+                <div-instr hidden>
+                    <h1>控制阶段</h1>
+                    <p>相同的图形依次出现在不同位置，请先记住图形的出现顺序及位置。</p>
+                    <div-eg>
+                        <span>范例</span>
+                        <div-block>
+                            <div-grid>
+                                <span></span>
+                                <span></span>
+                                <span><b>⬣</b></span>
+                                <span></span>
+                                <span-ctr></span-ctr>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div-grid>
+                        </div-block>
+                        <div-arrow>➔</div-arrow>
+                        <div-block>
+                            <div-grid>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span-ctr></span-ctr>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span><b>⬣</b></span>
+                            </div-grid>
+                        </div-block>
+                        <div-arrow>➔</div-arrow>
+                        <div-block>
+                            <div-grid>
+                                <span><b>⬣</b></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span-ctr></span-ctr>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div-grid>
+                        </div-block>
+                        <div-more>. . .</div-more>
+                    </div-eg>
+                </div-instr>
+                <div-instr hidden>
+                    <h1>控制阶段</h1>
+                    <p>接着，作答时请依照图形的出现顺序及位置，依次点击对应的位置。</p>
+                    <div-eg>
+                        <span>范例</span>
+                        <div-block>
+                            <div-grid>
+                                <span></span>
+                                <span></span>
+                                <span-cor><b>✔</b></span-cor>
+                                <span></span>
+                                <span-ctr></span-ctr>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div-grid>
+                        </div-block>
+                        <div-arrow>➔</div-arrow>
+                        <div-block>
+                            <div-grid>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span-ctr></span-ctr>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span-cor><b>✔</b></span-cor>
+                            </div-grid>
+                        </div-block>
+                        <div-arrow>➔</div-arrow>
+                        <div-block>
+                            <div-grid>
+                                <span-cor><b>✔</b></span-cor>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span-ctr></span-ctr>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div-grid>
+                        </div-block>
+                        <div-more>. . .</div-more>
+                    </div-eg>
+                </div-instr>
+                <div-instr hidden>
+                    <h1>测验即将开始</h1>
+                    <p>本测验需要大约 15 分钟完成，请全程保持专注。</p>
+                    <div>
+                        <ul>
+                            <li>学习阶段 : 记住图形与位置的对应关系。</li>
+                            <li>控制阶段 : 记住图形出现的位置及顺序。</li>
+                            <li>作答时，请尽快且正确地选择位置。</li>
+                        </ul>
+                    </div>
+                </div-instr>
+                <nav hidden>
+                    <button>上一页</button>
+                    <span></span>
+                    <button>下一页</button>
+                </nav>
+            </div>
+            <div id="pal" hidden>
+                <div-cover>
+                    <h1>PAL 测验即将开始</h1>
+                    <p>测验期间请保持专注，请勿切换至其他标签页</p>
+                    <button>开始测验</button>
+                </div-cover>
+                <div-msg hidden>
+                    <h1></h1>
+                    <p></p>
+                </div-msg>
+                <div-grid hidden>
+                    <button disabled>
+                        <span hidden>正確位置</span>
+                        <img alt="" draggable="false" hidden>
+                    </button>
+                    <button disabled>
+                        <span hidden>正確位置</span>
+                        <img alt="" draggable="false" hidden>
+                    </button>
+                    <button disabled>
+                        <span hidden>正確位置</span>
+                        <img alt="" draggable="false" hidden>
+                    </button>
+                    <button disabled>
+                        <span hidden>正確位置</span>
+                        <img alt="" draggable="false" hidden>
+                    </button>
+                    <div-center>
+                        <span-fix hidden>+</span-fix>
+                        <img alt="" draggable="false" hidden>
+                    </div-center>
+                    <button disabled>
+                        <span hidden>正確位置</span>
+                        <img alt="" draggable="false" hidden>
+                    </button>
+                    <button disabled>
+                        <span hidden>正確位置</span>
+                        <img alt="" draggable="false" hidden>
+                    </button>
+                    <button disabled>
+                        <span hidden>正確位置</span>
+                        <img alt="" draggable="false" hidden>
+                    </button>
+                    <button disabled>
+                        <span hidden>正確位置</span>
+                        <img alt="" draggable="false" hidden>
+                    </button>
+                </div-grid>
+                <div-finish hidden>
+                    <span-tick>✔</span-tick>
+                    <span>测验进度 : 4 / 4</span>
+                    <div>
+                        <span-bar></span-bar>
+                        <span-bar></span-bar>
+                        <span-bar></span-bar>
+                        <span-bar></span-bar>
+                    </div>
+                    <h1>测验均已完成，非常感谢您的参与！</h1>
+                    <p>稍后请点击下方按钮返回 Prolific，以完成本次实验。</p>
+                    <button>返回 Prolific</button>
+                </div-finish>
+            </div>
+        </main>
+    </body>
+</html>
