@@ -72,16 +72,16 @@ const id = param.get("id");
 const group = param.get("group");
 const level = param.get("level");
 if(!id?.trim()) {
-    alert("id 參數錯誤");
-    throw new Error("id 參數錯誤");
+    alert("id 参数错误");
+    throw new Error("id 参数错误");
 }
 if(!["younger", "older"].includes(group)) {
-    alert("group 參數錯誤");
-    throw new Error("group 參數錯誤");
+    alert("group 参数错误");
+    throw new Error("group 参数错误");
 }
 if(!["easy", "difficult"].includes(level)) {
-    alert("level 參數錯誤");
-    throw new Error("level 參數錯誤");
+    alert("level 参数错误");
+    throw new Error("level 参数错误");
 }
 const labt_cover = labt.querySelector("div-cover");
 const labt_cover_btn = labt_cover.querySelector("button");

@@ -1473,6 +1473,9 @@ main {
     padding: 0 1rem;
     transform: translateY(-0.5rem);
 }
+#pal-instr nav span {
+    color: white;
+}
 #pal-instr nav button {
     width: 6.4rem;
     height: 2.4rem;
